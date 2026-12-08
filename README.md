@@ -73,7 +73,7 @@ booster's status message is there. Nothing we sent there made it move:
    security access: a lockout can be permanent.
 5. **The OVCS/ocelot frames on Pair A.** Still nothing, and deliberately bad checksums
    didn't even set a fault. The booster wasn't listening for them on this pair.
-
+https://github.com/ericraze16/ibooster2-tesla-can/blob/main/README.md
 What fooled us: the status message `0x39D` is sent on **both** pairs, so Pair A looked like
 the booster's main bus.
 
@@ -92,7 +92,7 @@ switched to external braking 0.28 seconds after our first request, with no fault
 *The first command on Pair B. The booster accepted the request 0.28 s after it was sent.
 The rod moves as soon as the commanded speed goes above zero: the command is a velocity.*
 
-[![The booster on the bench, driven over CAN](docs/img/bench-poster.webp)](docs/img/bench.mp4)
+https://github.com/user-attachments/assets/23a8fe6e-62d4-420b-84f4-47215700e4f2
 
 *The bare booster on the bench, driven over CAN from a laptop.*
 
