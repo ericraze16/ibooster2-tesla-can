@@ -1,0 +1,68 @@
+[
+ {
+  "label": "A_mode1_baseline",
+  "nibble_38B": 4,
+  "nibble_38C": 4,
+  "istate_at_zero_flow": "EXTERNAL_BRAKE_REQUEST",
+  "ibst_at_zero_flow": "IBOOSTER_ACTUATION",
+  "f38_at_zero_flow": "42 67",
+  "result": "stall",
+  "peak_out_mm": 18.69,
+  "in_at_peak_mm": 16.62,
+  "move_s": 4.46,
+  "states": [
+   [
+    "IBOOSTER_ACTUATION",
+    "EXTERNAL_BRAKE_REQUEST"
+   ]
+  ],
+  "f38_codes": [
+   "42 00",
+   "42 67"
+  ],
+  "f38_b3_min": 0,
+  "f38_b3_max": 103,
+  "f38_at_hold": "42 00",
+  "ready_after": true,
+  "ibst_after": "IBOOSTER_READY"
+ },
+ {
+  "label": "B_38C_mode2",
+  "nibble_38B": 4,
+  "nibble_38C": 8,
+  "istate_at_zero_flow": "EXTERNAL_BRAKE_REQUEST",
+  "ibst_at_zero_flow": "IBOOSTER_ACTUATION",
+  "f38_at_zero_flow": "42 67",
+  "result": "stall",
+  "peak_out_mm": 18.67,
+  "in_at_peak_mm": 16.62,
+  "move_s": 4.47,
+  "states": [
+   [
+    "IBOOSTER_ACTUATION",
+    "EXTERNAL_BRAKE_REQUEST"
+   ]
+  ],
+  "f38_codes": [
+   "42 1d",
+   "42 67",
+   "43 67"
+  ],
+  "f38_b3_min": 29,
+  "f38_b3_max": 103,
+  "f38_at_hold": "42 1d",
+  "ready_after": true,
+  "ibst_after": "IBOOSTER_READY"
+ },
+ {
+  "label": "C_both_mode2",
+  "nibble_38B": 8,
+  "nibble_38C": 8,
+  "istate_at_zero_flow": "NO_MODE_ACTIVE",
+  "ibst_at_zero_flow": "IBOOSTER_READY",
+  "f38_at_zero_flow": "42 6e",
+  "result": "request_not_accepted",
+  "ready_after": true,
+  "ibst_after": "IBOOSTER_READY"
+ }
+]

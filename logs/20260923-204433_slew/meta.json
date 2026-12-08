@@ -1,0 +1,7 @@
+{
+  "experiment": "slew",
+  "channel": "slcan0",
+  "started": "20260923-204433",
+  "frames_rx": 5355,
+  "frames_tx": 8388
+}

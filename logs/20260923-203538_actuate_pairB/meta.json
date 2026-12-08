@@ -1,0 +1,7 @@
+{
+  "experiment": "actuate_pairB",
+  "channel": "slcan0",
+  "started": "20260923-203538",
+  "frames_rx": 519,
+  "frames_tx": 696
+}
