@@ -5,7 +5,7 @@ booster out of a wrecked Tesla Model 3 for about CAD 300, worked out how to comm
 over CAN, and are publishing all of it: the messages, the bench data, the code, and what
 went wrong along the way.
 
-*By Eric Aleong, Actuate Labs · December 2026*
+*By Eric Aleong · December 2026*
 
 > **Safety.** This is reverse-engineered control of a brake actuator, done on a bench
 > and, later, in a vehicle on a private closed course. It isn't validated to any safety
@@ -73,7 +73,7 @@ booster's status message is there. Nothing we sent there made it move:
    security access: a lockout can be permanent.
 5. **The OVCS/ocelot frames on Pair A.** Still nothing, and deliberately bad checksums
    didn't even set a fault. The booster wasn't listening for them on this pair.
-https://github.com/ericraze16/ibooster2-tesla-can/blob/main/README.md
+
 What fooled us: the status message `0x39D` is sent on **both** pairs, so Pair A looked like
 the booster's main bus.
 
